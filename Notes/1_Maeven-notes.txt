@@ -1,0 +1,17 @@
+Maeven is a dependency management tool and also takes care about the lifecycle stuff - clean,
+run, compile etc.
+POM stands for Product Object Model.
+Every library has three things - GAV (Group Id - Reverse Domain Name, Artifact Id - Project Name and
+Version). If i wanna make my own library, I want it to be unique and Group ID helps us to do that
+because domains are unique.
+Putting dependency in POM, also gives us the transitively dependent JAR files.
+
+EFFECTIVE POM: When Maeven wants to work with pom, it does not look at pom file, but it looks at effective
+POM, which contains a lot more things like plugins etc including what is there our POM file.
+
+ARCHETYPE: It is just a project structure, besically we can use already existing templates to start off with
+our project.
+
+How and from Maeven gets us the repository?:
+Maeven first search in local machine (.m2 folder in home in mac, it is hidden)
+if not found, it goes it maeven central and keep a copy locally

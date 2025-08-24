@@ -1,0 +1,4 @@
+JDBC is a part of JDK, it provides api to connect with DB. It just provides starting Classes and
+Interfaces which needs to be implemented by the DB (or the BD driver, which we do by installing the
+libraries or the jar files). For changing db, we just need to change the dependency and the connection
+string.
